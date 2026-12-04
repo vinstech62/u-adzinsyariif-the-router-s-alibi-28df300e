@@ -8,7 +8,7 @@ Entrants write one funny line, 140 characters or fewer, as the excuse their WiFi
 
 This program writes one such line to `$MAKEFUN_OUTPUT_DIR/entry.txt`:
 
-> I dropped you the second you said 'I do' because even I couldn't handle that kind of commitment. It wasn't you. It was the bandwidth.
+> I dropped you the second you said 'I do': even I couldn't handle that kind of commitment. It wasn't you. It was the bandwidth.
 
 ## Run
 
